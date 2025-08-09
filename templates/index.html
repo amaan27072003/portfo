@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Amaan Ansari</h1>
+        <p>This is a personal portfolio website built using Python, Flask, HTML, and CSS. The site features a clean and modern neomorphic design, showcasing a personal introduction and a section for projects. A fully functional contact form allows visitors to send messages, which are logged to the console. The entire application is responsive and provides a strong foundation for a professional online presence.</p>
+    </header>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="/contact" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" required></textarea><br><br>
+            <input type="submit" value="Send">
+        </form>
+    </section>
+</body>
+</html>
